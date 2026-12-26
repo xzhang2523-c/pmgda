@@ -1,0 +1,7 @@
+# Keep the original experiment records and MuJoCo model hashes on every OS.
+results/**/*.csv text eol=lf
+results/**/*.json text eol=lf
+pmgda/morl/assets/*.xml text eol=lf
+*.zip binary
+*.png binary
+*.pdf binary

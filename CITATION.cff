@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "Please cite the PMGDA article in IEEE TETCI. If you use the implementation or benchmarks, please also cite LibMOON (NeurIPS 2024)."
+title: "PMGDA"
+type: software
+authors:
+  - name: "PMGDA contributors"
+repository-code: "https://github.com/xzhang2523-c/pmgda"
+preferred-citation:
+  type: article
+  title: "PMGDA: A Preference-Based Multiple Gradient Descent Algorithm"
+  authors:
+    - family-names: Zhang
+      given-names: Xiaoyuan
+      orcid: "https://orcid.org/0000-0003-4370-3112"
+    - family-names: Lin
+      given-names: Xi
+      orcid: "https://orcid.org/0000-0001-5298-6893"
+    - family-names: Zhang
+      given-names: Qingfu
+      orcid: "https://orcid.org/0000-0003-0786-0671"
+  journal: "IEEE Transactions on Emerging Topics in Computational Intelligence"
+  year: 2026
+  month: 4
+  volume: 10
+  issue: 2
+  start: 1098
+  end: 1110
+  doi: "10.1109/TETCI.2025.3526459"
+  url: "https://doi.org/10.1109/TETCI.2025.3526459"
+references:
+  - type: conference-paper
+    title: "LibMOON: A Gradient-based MultiObjective OptimizatioN Library in PyTorch"
+    authors:
+      - family-names: Zhang
+        given-names: Xiaoyuan
+      - family-names: Zhao
+        given-names: Liang
+      - family-names: Yu
+        given-names: Yingying
+      - family-names: Lin
+        given-names: Xi
+      - family-names: Chen
+        given-names: Yifan
+      - family-names: Zhao
+        given-names: Han
+      - family-names: Zhang
+        given-names: Qingfu
+    collection-title: "Advances in Neural Information Processing Systems"
+    volume: 37
+    year: 2024
+    start: 2026
+    end: 2044
+    doi: "10.52202/079017-0065"
+    url: "https://doi.org/10.52202/079017-0065"
